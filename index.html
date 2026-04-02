@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>South Indian Wedding Checklist</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --crimson: #8B1A1A;
+    --deep-gold: #C8922A;
+    --gold: #E8B84B;
+    --pale-gold: #F5E6C3;
+    --cream: #FDF6EC;
+    --warm-white: #FFFAF3;
+    --bark: #3D2B1F;
+    --muted: #8A7060;
+    --border: rgba(200,146,42,0.25);
+    --shadow: rgba(61,43,31,0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--bark);
+    min-height: 100vh;
+  }
+
+  /* HEADER */
+  header {
+    background: linear-gradient(135deg, var(--crimson) 0%, #5C0E0E 60%, var(--bark) 100%);
+    padding: 48px 32px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C8922A' fill-opacity='0.08'%3E%3Cpath d='M30 0L60 30L30 60L0 30Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat;
+    opacity: 0.6;
+  }
+  .header-ornament {
+    font-size: 28px;
+    letter-spacing: 12px;
+    color: var(--gold);
+    margin-bottom: 8px;
+    position: relative;
+  }
+  header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 400;
+    color: var(--pale-gold);
+    letter-spacing: 2px;
+    position: relative;
+    line-height: 1.15;
+  }
+  header h1 span { color: var(--gold); font-style: italic; }
+  .header-sub {
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(245,230,195,0.6);
+    margin-top: 10px;
+    position: relative;
+  }
+  .header-divider {
+    width: 120px; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 16px auto 0;
+    position: relative;
+  }
+
+  /* CONTROLS BAR */
+  .controls-bar {
+    background: var(--warm-white);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px var(--shadow);
+  }
+  .progress-wrap {
+    flex: 1;
+    min-width: 200px;
+  }
+  .progress-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+  }
+  .progress-bar-outer {
+    background: var(--pale-gold);
+    border-radius: 99px;
+    height: 7px;
+    overflow: hidden;
+  }
+  .progress-bar-inner {
+    height: 100%;
+    background: linear-gradient(90deg, var(--crimson), var(--deep-gold));
+    border-radius: 99px;
+    transition: width 0.4s ease;
+  }
+  .btn {
+    padding: 9px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: all 0.2s;
+  }
+  .btn-primary {
+    background: var(--crimson);
+    color: white;
+  }
+  .btn-primary:hover { background: #6e1515; transform: translateY(-1px); }
+  .btn-secondary {
+    background: var(--pale-gold);
+    color: var(--bark);
+    border: 1px solid var(--border);
+  }
+  .btn-secondary:hover { background: #eddcb0; }
+  .btn-gold {
+    background: linear-gradient(135deg, var(--deep-gold), var(--gold));
+    color: white;
+  }
+  .btn-gold:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+  /* MAIN LAYOUT */
+  .main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 16px 80px;
+  }
+
+  /* CATEGORY */
+  .category {
+    background: var(--warm-white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px var(--shadow);
+    animation: fadeIn 0.4s ease;
+  }
+  @keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+
+  .category-header {
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    background: linear-gradient(90deg, rgba(139,26,26,0.06), transparent);
+    border-bottom: 1px solid var(--border);
+    gap: 12px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .category-icon { font-size: 22px; }
+  .category-title-wrap { flex: 1; }
+  .category-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--crimson);
+  }
+  .category-progress-text {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+    letter-spacing: 0.3px;
+  }
+  .category-actions { display: flex; gap: 8px; align-items: center; }
+  .collapse-btn {
+    background: none; border: none; cursor: pointer;
+    font-size: 18px; color: var(--muted); padding: 4px;
+    transition: transform 0.3s;
+  }
+  .collapse-btn.collapsed { transform: rotate(-90deg); }
+  .icon-btn {
+    background: none; border: none; cursor: pointer;
+    font-size: 16px; padding: 5px; border-radius: 4px;
+    transition: all 0.15s; color: var(--muted);
+  }
+  .icon-btn:hover { background: var(--pale-gold); color: var(--bark); }
+  .icon-btn.danger:hover { background: #fde8e8; color: var(--crimson); }
+
+  /* ITEMS LIST */
+  .items-list { padding: 12px 16px; }
+  .items-list.collapsed { display: none; }
+
+  .checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 10px;
+    border-radius: 7px;
+    transition: background 0.15s;
+    group: true;
+  }
+  .checklist-item:hover { background: rgba(245,230,195,0.4); }
+
+  .checklist-item input[type="checkbox"] {
+    width: 18px; height: 18px;
+    accent-color: var(--crimson);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .item-label {
+    flex: 1;
+    font-size: 14px;
+    color: var(--bark);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .item-label:hover { color: var(--deep-gold); }
+  .item-label.done {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+  .item-note-btn {
+    background: none; border: 1px solid var(--border);
+    border-radius: 5px; padding: 4px 9px;
+    font-size: 11px; cursor: pointer;
+    color: var(--muted); transition: all 0.15s;
+    white-space: nowrap;
+    display: flex; align-items: center; gap: 4px;
+  }
+  .item-note-btn:hover {
+    background: var(--pale-gold);
+    border-color: var(--deep-gold);
+    color: var(--bark);
+  }
+  .item-note-btn.has-note {
+    background: linear-gradient(135deg, rgba(200,146,42,0.15), rgba(232,184,75,0.1));
+    border-color: var(--deep-gold);
+    color: var(--deep-gold);
+    font-weight: 500;
+  }
+  .item-del-btn {
+    background: none; border: none; cursor: pointer;
+    font-size: 14px; color: transparent; padding: 4px;
+    border-radius: 4px; transition: all 0.15s;
+  }
+  .checklist-item:hover .item-del-btn { color: #ccc; }
+  .item-del-btn:hover { color: var(--crimson) !important; background: #fde8e8; }
+
+  /* ADD ITEM ROW */
+  .add-item-row {
+    display: flex; gap: 8px;
+    padding: 8px 10px 12px;
+  }
+  .add-item-input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    background: transparent;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--bark);
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .add-item-input:focus { border-color: var(--deep-gold); background: var(--cream); }
+  .add-item-input::placeholder { color: var(--muted); }
+
+  /* ADD CATEGORY */
+  .add-category-section {
+    background: var(--warm-white);
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 24px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .add-category-section:hover { border-color: var(--deep-gold); background: rgba(245,230,195,0.3); }
+  .add-category-text { color: var(--muted); font-size: 14px; }
+
+  /* ===== NOTEPAD MODAL ===== */
+  .modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(61,43,31,0.55);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: flex; align-items: center; justify-content: center;
+    padding: 16px;
+    animation: overlayIn 0.2s ease;
+  }
+  @keyframes overlayIn { from { opacity:0; } to { opacity:1; } }
+
+  .notepad-modal {
+    background: var(--warm-white);
+    border-radius: 14px;
+    width: 100%;
+    max-width: 620px;
+    max-height: 85vh;
+    display: flex; flex-direction: column;
+    box-shadow: 0 24px 60px rgba(61,43,31,0.3), 0 0 0 1px var(--border);
+    animation: modalIn 0.25s cubic-bezier(0.34,1.56,0.64,1);
+    overflow: hidden;
+  }
+  @keyframes modalIn { from { transform: scale(0.93) translateY(12px); opacity:0; } to { transform: scale(1) translateY(0); opacity:1; } }
+
+  .notepad-header {
+    background: linear-gradient(135deg, var(--crimson), #5C0E0E);
+    padding: 18px 22px;
+    display: flex; align-items: flex-start; gap: 12px;
+  }
+  .notepad-icon { font-size: 24px; }
+  .notepad-title-wrap { flex: 1; }
+  .notepad-item-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--pale-gold);
+    line-height: 1.2;
+  }
+  .notepad-category-name {
+    font-size: 11px;
+    color: rgba(245,230,195,0.6);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 2px;
+  }
+  .modal-close {
+    background: rgba(255,255,255,0.15); border: none;
+    color: var(--pale-gold); cursor: pointer;
+    width: 30px; height: 30px; border-radius: 50%;
+    font-size: 16px; display: flex; align-items: center; justify-content: center;
+    transition: background 0.15s; flex-shrink: 0;
+  }
+  .modal-close:hover { background: rgba(255,255,255,0.25); }
+
+  .notepad-toolbar {
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex; gap: 8px; flex-wrap: wrap;
+    background: rgba(245,230,195,0.2);
+  }
+  .toolbar-btn {
+    padding: 5px 12px; border-radius: 5px;
+    border: 1px solid var(--border); background: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px; cursor: pointer;
+    color: var(--bark); transition: all 0.15s;
+  }
+  .toolbar-btn:hover { background: var(--pale-gold); border-color: var(--deep-gold); }
+
+  .notepad-body {
+    flex: 1; overflow-y: auto; padding: 16px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+
+  .notepad-textarea {
+    width: 100%;
+    min-height: 200px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--bark);
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .notepad-textarea:focus { border-color: var(--deep-gold); box-shadow: 0 0 0 3px rgba(200,146,42,0.1); }
+  .notepad-textarea::placeholder { color: #bbb; font-style: italic; }
+
+  /* QUICK ENTRY for lists */
+  .quick-list-section { }
+  .quick-list-title {
+    font-size: 12px; font-weight: 500;
+    color: var(--muted); margin-bottom: 8px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+  .quick-list-items { list-style: none; margin-bottom: 10px; }
+  .quick-list-item {
+    display: flex; align-items: center; gap: 8px;
+    padding: 7px 10px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-bottom: 5px;
+    font-size: 13.5px;
+    animation: fadeIn 0.2s ease;
+  }
+  .quick-list-item span { flex: 1; }
+  .quick-list-item .del-entry {
+    background: none; border: none; cursor: pointer;
+    font-size: 13px; color: #ccc; transition: color 0.15s;
+  }
+  .quick-list-item .del-entry:hover { color: var(--crimson); }
+  .quick-add-row {
+    display: flex; gap: 8px;
+  }
+  .quick-add-input {
+    flex: 1; padding: 8px 12px;
+    border: 1px dashed var(--border);
+    border-radius: 6px; background: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px; color: var(--bark); outline: none;
+    transition: border-color 0.2s;
+  }
+  .quick-add-input:focus { border-color: var(--deep-gold); }
+  .quick-add-input::placeholder { color: #bbb; }
+
+  .notepad-footer {
+    padding: 14px 16px;
+    border-top: 1px solid var(--border);
+    display: flex; justify-content: flex-end; gap: 10px;
+    background: rgba(245,230,195,0.15);
+  }
+
+  /* ADD CATEGORY MODAL */
+  .simple-modal {
+    background: var(--warm-white);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 20px 50px rgba(61,43,31,0.25);
+    animation: modalIn 0.25s cubic-bezier(0.34,1.56,0.64,1);
+    overflow: hidden;
+  }
+  .simple-modal-header {
+    background: linear-gradient(135deg, var(--deep-gold), var(--gold));
+    padding: 16px 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: white;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .simple-modal-body { padding: 20px; }
+  .form-group { margin-bottom: 14px; }
+  .form-label { font-size: 12px; font-weight: 500; color: var(--muted); margin-bottom: 6px; display: block; letter-spacing: 0.5px; text-transform: uppercase; }
+  .form-input {
+    width: 100%; padding: 10px 12px;
+    border: 1px solid var(--border); border-radius: 7px;
+    background: white; font-family: 'DM Sans', sans-serif;
+    font-size: 14px; color: var(--bark); outline: none;
+    transition: border-color 0.2s;
+  }
+  .form-input:focus { border-color: var(--deep-gold); box-shadow: 0 0 0 3px rgba(200,146,42,0.1); }
+  .emoji-grid {
+    display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;
+  }
+  .emoji-opt {
+    width: 36px; height: 36px; border-radius: 6px;
+    border: 1.5px solid var(--border); background: white;
+    font-size: 18px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.15s;
+  }
+  .emoji-opt:hover, .emoji-opt.selected { border-color: var(--deep-gold); background: var(--pale-gold); }
+  .simple-modal-footer { padding: 14px 20px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 10px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 600px) {
+    header { padding: 32px 16px 28px; }
+    .controls-bar { padding: 12px 14px; }
+    .notepad-modal { max-height: 90vh; }
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+
+  /* PRINT */
+  @media print {
+    .controls-bar, .item-del-btn, .item-note-btn, .add-item-row, .add-category-section, .icon-btn, .collapse-btn { display: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-ornament">✦ ॐ ✦</div>
+  <h1>South Indian <span>Wedding</span><br>Checklist</h1>
+  <div class="header-sub">Plan every detail with grace</div>
+  <div class="header-divider"></div>
+</header>
+
+<div class="controls-bar">
+  <div class="progress-wrap">
+    <div class="progress-label" id="progress-label">0 of 0 tasks completed</div>
+    <div class="progress-bar-outer">
+      <div class="progress-bar-inner" id="progress-bar" style="width:0%"></div>
+    </div>
+  </div>
+  <button class="btn btn-gold" onclick="openAddCategory()">＋ Add Category</button>
+  <button class="btn btn-secondary" onclick="exportData()">⬇ Export</button>
+</div>
+
+<div class="main" id="main-content"></div>
+
+<!-- NOTEPAD MODAL -->
+<div class="modal-overlay" id="notepad-overlay" style="display:none" onclick="closeNotepadOnOverlay(event)">
+  <div class="notepad-modal" id="notepad-modal">
+    <div class="notepad-header">
+      <div class="notepad-icon">📝</div>
+      <div class="notepad-title-wrap">
+        <div class="notepad-item-name" id="notepad-item-title">Item</div>
+        <div class="notepad-category-name" id="notepad-cat-title">Category</div>
+      </div>
+      <button class="modal-close" onclick="closeNotepad()">✕</button>
+    </div>
+    <div class="notepad-toolbar">
+      <button class="toolbar-btn" onclick="setNoteMode('free')">📄 Free Notes</button>
+      <button class="toolbar-btn" onclick="setNoteMode('list')">📋 List Mode</button>
+    </div>
+    <div class="notepad-body" id="notepad-body"></div>
+    <div class="notepad-footer">
+      <button class="btn btn-secondary" onclick="closeNotepad()">Close</button>
+      <button class="btn btn-primary" onclick="saveNote()">Save Note</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD CATEGORY MODAL -->
+<div class="modal-overlay" id="cat-overlay" style="display:none" onclick="closeCatOnOverlay(event)">
+  <div class="simple-modal">
+    <div class="simple-modal-header">
+      ＋ Add New Category
+      <button class="modal-close" onclick="closeAddCategory()">✕</button>
+    </div>
+    <div class="simple-modal-body">
+      <div class="form-group">
+        <label class="form-label">Category Name</label>
+        <input type="text" class="form-input" id="new-cat-name" placeholder="e.g. Photography, Catering..." onkeydown="if(event.key==='Enter') confirmAddCategory()">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Choose Icon</label>
+        <div class="emoji-grid" id="emoji-grid"></div>
+      </div>
+    </div>
+    <div class="simple-modal-footer">
+      <button class="btn btn-secondary" onclick="closeAddCategory()">Cancel</button>
+      <button class="btn btn-primary" onclick="confirmAddCategory()">Add Category</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===================== DATA =====================
+const STORAGE_KEY = 'si_wedding_checklist_v2';
+
+const defaultData = {
+  categories: [
+    {
+      id: 'venues', icon: '🏛️', title: 'Venues & Booking',
+      items: [
+        { id:'v1', text:'Book wedding venue (Kalyana Mandapam / Marriage Hall)', done:false },
+        { id:'v2', text:'Book reception venue', done:false },
+        { id:'v3', text:'Book hall for Nalangu / Mehendi function', done:false },
+        { id:'v4', text:'Confirm capacity & parking', done:false },
+        { id:'v5', text:'Book accommodation for outstation guests', done:false },
+      ]
+    },
+    {
+      id: 'priest', icon: '🕉️', title: 'Priest & Rituals',
+      items: [
+        { id:'p1', text:'Book Vedic priest (Vadhyar)', done:false },
+        { id:'p2', text:'Fix muhurtham date & time with astrologer', done:false },
+        { id:'p3', text:'Prepare ritual items list (Samagri)', done:false },
+        { id:'p4', text:'Book Ganapathi Homam', done:false },
+        { id:'p5', text:'Arrange for Kashi Yatra ceremony props', done:false },
+        { id:'p6', text:'Confirm Saptapadi (7 steps) arrangements', done:false },
+      ]
+    },
+    {
+      id: 'guests', icon: '👨‍👩‍👧‍👦', title: 'Guest Management',
+      items: [
+        { id:'g1', text:'Finalize guest list', done:false },
+        { id:'g2', text:'Confirm guest count (bride side)', done:false },
+        { id:'g3', text:'Confirm guest count (groom side)', done:false },
+        { id:'g4', text:'Send invitations (print & digital)', done:false },
+        { id:'g5', text:'Share Google Maps / venue directions', done:false },
+        { id:'g6', text:'Arrange transport for guests', done:false },
+      ]
+    },
+    {
+      id: 'catering', icon: '🍽️', title: 'Catering & Food',
+      items: [
+        { id:'c1', text:'Book caterer (Sadya / Full Meals setup)', done:false },
+        { id:'c2', text:'Finalize menu (Sambar, Rasam, Kootu, Payasam etc.)', done:false },
+        { id:'c3', text:'Arrange banana leaf service', done:false },
+        { id:'c4', text:'Book sweets & snacks vendor', done:false },
+        { id:'c5', text:'Arrange filter coffee / tea service', done:false },
+        { id:'c6', text:'Plan for breakfast & dinner separate menus', done:false },
+        { id:'c7', text:'Confirm number of meals for each function', done:false },
+      ]
+    },
+    {
+      id: 'bridal', icon: '👰', title: 'Bridal Preparations',
+      items: [
+        { id:'b1', text:'Buy Kanjivaram silk saree (wedding saree)', done:false },
+        { id:'b2', text:'Buy Madisar saree for bride', done:false },
+        { id:'b3', text:'Book bridal jewellery (Haar, Maang Tikka, Vanki, etc.)', done:false },
+        { id:'b4', text:'Book bridal makeup artist', done:false },
+        { id:'b5', text:'Book bridal mehendi / henna artist', done:false },
+        { id:'b6', text:'Floral hair decoration (Poo Jadai)', done:false },
+        { id:'b7', text:'Bridal blouse stitching / fitting', done:false },
+        { id:'b8', text:'Trial makeup session', done:false },
+      ]
+    },
+    {
+      id: 'groom', icon: '🤵', title: 'Groom Preparations',
+      items: [
+        { id:'gr1', text:'Buy Dhoti & Angavastram (silk)', done:false },
+        { id:'gr2', text:'Buy groom kurta / sherwani for reception', done:false },
+        { id:'gr3', text:'Buy Panchakacham dhoti', done:false },
+        { id:'gr4', text:'Get grooming / haircut done', done:false },
+        { id:'gr5', text:'Buy accessories (ring, watch, footwear)', done:false },
+      ]
+    },
+    {
+      id: 'decor', icon: '🌸', title: 'Decorations & Flowers',
+      items: [
+        { id:'d1', text:'Book flower decorator', done:false },
+        { id:'d2', text:'Arrange Marigold & Jasmine flowers in bulk', done:false },
+        { id:'d3', text:'Mango leaves & banana tree for entrance', done:false },
+        { id:'d4', text:'Kolam (Rangoli) artist booking', done:false },
+        { id:'d5', text:'Wedding mandap decoration', done:false },
+        { id:'d6', text:'Stage & backdrop decoration for reception', done:false },
+        { id:'d7', text:'Floral car decoration', done:false },
+      ]
+    },
+    {
+      id: 'photography', icon: '📸', title: 'Photography & Videography',
+      items: [
+        { id:'ph1', text:'Book wedding photographer', done:false },
+        { id:'ph2', text:'Book videographer / cinematographer', done:false },
+        { id:'ph3', text:'Discuss candid photography package', done:false },
+        { id:'ph4', text:'Arrange drone footage if needed', done:false },
+        { id:'ph5', text:'Pre-wedding photoshoot', done:false },
+        { id:'ph6', text:'Share shot list / moments to capture', done:false },
+      ]
+    },
+    {
+      id: 'music', icon: '🎵', title: 'Music & Entertainment',
+      items: [
+        { id:'m1', text:'Book Nadaswaram & Tavil artists', done:false },
+        { id:'m2', text:'Book DJ / Band for reception', done:false },
+        { id:'m3', text:'Arrange Carnatic classical musicians', done:false },
+        { id:'m4', text:'Confirm sound system & mic setup', done:false },
+        { id:'m5', text:'Prepare song playlist for functions', done:false },
+      ]
+    },
+    {
+      id: 'invitations', icon: '💌', title: 'Invitations & Cards',
+      items: [
+        { id:'i1', text:'Design wedding invitation card', done:false },
+        { id:'i2', text:'Print invitation cards', done:false },
+        { id:'i3', text:'Digital invite (WhatsApp / e-invite)', done:false },
+        { id:'i4', text:'Newspaper wedding announcement', done:false },
+        { id:'i5', text:'Distribute invitations personally to VIPs', done:false },
+      ]
+    },
+    {
+      id: 'shopping', icon: '🛍️', title: 'Shopping & Gifts',
+      items: [
+        { id:'sh1', text:'Buy sarees for bride\'s family functions', done:false },
+        { id:'sh2', text:'Buy return gifts for guests', done:false },
+        { id:'sh3', text:'Arrange Varisai (trousseau) items', done:false },
+        { id:'sh4', text:'Buy items for Seer (dowry trays)', done:false },
+        { id:'sh5', text:'Dry fruits & sweet boxes for distribution', done:false },
+        { id:'sh6', text:'Wedding favors / token gifts', done:false },
+      ]
+    },
+    {
+      id: 'logistics', icon: '🚗', title: 'Logistics & Travel',
+      items: [
+        { id:'l1', text:'Arrange wedding car / decorated vehicle', done:false },
+        { id:'l2', text:'Book bus / van for bridal party', done:false },
+        { id:'l3', text:'Airport / station pickup for outstation guests', done:false },
+        { id:'l4', text:'Book honeymoon travel & hotel', done:false },
+        { id:'l5', text:'Parking arrangements at venue', done:false },
+      ]
+    },
+    {
+      id: 'legal', icon: '📋', title: 'Legal & Documentation',
+      items: [
+        { id:'le1', text:'Marriage registration appointment', done:false },
+        { id:'le2', text:'Collect required documents (Aadhaar, DOB proof)', done:false },
+        { id:'le3', text:'Change name in official documents (post wedding)', done:false },
+        { id:'le4', text:'Marriage certificate collection', done:false },
+      ]
+    },
+    {
+      id: 'budget', icon: '💰', title: 'Budget & Finance',
+      items: [
+        { id:'bu1', text:'Set overall wedding budget', done:false },
+        { id:'bu2', text:'Track vendor payments & advance deposits', done:false },
+        { id:'bu3', text:'Cash arrangements for rituals & tips', done:false },
+        { id:'bu4', text:'Final payment schedule with all vendors', done:false },
+        { id:'bu5', text:'Keep buffer fund for emergencies', done:false },
+      ]
+    },
+  ],
+  notes: {}
+};
+
+// ===================== STATE =====================
+let state = loadState();
+let notepadTarget = null; // { catId, itemId }
+let noteMode = 'free';
+let selectedEmoji = '📋';
+let collapsedCats = {};
+
+function loadState() {
+  try {
+    const s = localStorage.getItem(STORAGE_KEY);
+    if (s) return JSON.parse(s);
+  } catch(e) {}
+  return JSON.parse(JSON.stringify(defaultData));
+}
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  updateProgress();
+}
+
+// ===================== RENDER =====================
+function render() {
+  const main = document.getElementById('main-content');
+  main.innerHTML = '';
+
+  state.categories.forEach(cat => {
+    const catEl = document.createElement('div');
+    catEl.className = 'category';
+    catEl.id = 'cat-' + cat.id;
+
+    const done = cat.items.filter(i => i.done).length;
+    const total = cat.items.length;
+    const collapsed = collapsedCats[cat.id];
+
+    catEl.innerHTML = `
+      <div class="category-header" onclick="toggleCollapse('${cat.id}')">
+        <div class="category-icon">${cat.icon}</div>
+        <div class="category-title-wrap">
+          <div class="category-title">${cat.title}</div>
+          <div class="category-progress-text">${done} of ${total} completed</div>
+        </div>
+        <div class="category-actions" onclick="event.stopPropagation()">
+          <button class="icon-btn danger" title="Delete category" onclick="deleteCategory('${cat.id}')">🗑️</button>
+          <button class="collapse-btn ${collapsed?'collapsed':''}" title="Collapse">▾</button>
+        </div>
+      </div>
+      <div class="items-list ${collapsed?'collapsed':''}" id="list-${cat.id}">
+        ${cat.items.map(item => renderItem(cat, item)).join('')}
+        <div class="add-item-row">
+          <input type="text" class="add-item-input" id="newinput-${cat.id}" placeholder="Add new item..." onkeydown="if(event.key==='Enter') addItem('${cat.id}')">
+          <button class="btn btn-secondary" style="font-size:12px;padding:7px 13px" onclick="addItem('${cat.id}')">＋ Add</button>
+        </div>
+      </div>
+    `;
+    main.appendChild(catEl);
+  });
+
+  // Add category button at bottom
+  const addBtn = document.createElement('div');
+  addBtn.className = 'add-category-section';
+  addBtn.onclick = openAddCategory;
+  addBtn.innerHTML = `<div class="add-category-text">＋ &nbsp;Add New Category</div>`;
+  main.appendChild(addBtn);
+
+  updateProgress();
+}
+
+function renderItem(cat, item) {
+  const note = state.notes[cat.id + '__' + item.id];
+  const hasNote = note && (note.free || (note.list && note.list.length > 0));
+  return `
+    <div class="checklist-item" id="item-${cat.id}-${item.id}">
+      <input type="checkbox" ${item.done?'checked':''} onchange="toggleItem('${cat.id}','${item.id}',this.checked)">
+      <span class="item-label ${item.done?'done':''}" onclick="openNotepad('${cat.id}','${item.id}')">${item.text}</span>
+      <button class="item-note-btn ${hasNote?'has-note':''}" onclick="openNotepad('${cat.id}','${item.id}')">
+        ${hasNote ? '📝 Notes' : '+ Notes'}
+      </button>
+      <button class="item-del-btn" title="Remove" onclick="deleteItem('${cat.id}','${item.id}')">✕</button>
+    </div>
+  `;
+}
+
+function updateProgress() {
+  let total = 0, done = 0;
+  state.categories.forEach(c => {
+    total += c.items.length;
+    done += c.items.filter(i => i.done).length;
+  });
+  const pct = total > 0 ? Math.round((done/total)*100) : 0;
+  document.getElementById('progress-label').textContent = `${done} of ${total} tasks completed — ${pct}%`;
+  document.getElementById('progress-bar').style.width = pct + '%';
+}
+
+// ===================== ACTIONS =====================
+function toggleItem(catId, itemId, checked) {
+  const cat = state.categories.find(c => c.id === catId);
+  const item = cat.items.find(i => i.id === itemId);
+  item.done = checked;
+  saveState();
+  // update label class
+  const label = document.querySelector(`#item-${catId}-${itemId} .item-label`);
+  if (label) label.className = 'item-label' + (checked?' done':'') + ' cursor-pointer';
+  updateProgress();
+}
+
+function deleteItem(catId, itemId) {
+  const cat = state.categories.find(c => c.id === catId);
+  cat.items = cat.items.filter(i => i.id !== itemId);
+  delete state.notes[catId + '__' + itemId];
+  saveState();
+  render();
+}
+
+function addItem(catId) {
+  const input = document.getElementById('newinput-' + catId);
+  const text = input.value.trim();
+  if (!text) return;
+  const cat = state.categories.find(c => c.id === catId);
+  const id = catId + '_' + Date.now();
+  cat.items.push({ id, text, done: false });
+  input.value = '';
+  saveState();
+  render();
+  setTimeout(() => document.getElementById('newinput-' + catId)?.focus(), 50);
+}
+
+function deleteCategory(catId) {
+  if (!confirm('Delete this entire category and all its items?')) return;
+  state.categories = state.categories.filter(c => c.id !== catId);
+  saveState();
+  render();
+}
+
+function toggleCollapse(catId) {
+  collapsedCats[catId] = !collapsedCats[catId];
+  render();
+}
+
+// ===================== NOTEPAD =====================
+function openNotepad(catId, itemId) {
+  notepadTarget = { catId, itemId };
+  const cat = state.categories.find(c => c.id === catId);
+  const item = cat.items.find(i => i.id === itemId);
+  document.getElementById('notepad-item-title').textContent = item.text;
+  document.getElementById('notepad-cat-title').textContent = cat.icon + '  ' + cat.title;
+
+  const note = state.notes[catId + '__' + itemId] || { free: '', list: [] };
+  noteMode = note.list && note.list.length > 0 ? 'list' : 'free';
+  renderNotepadBody(note);
+  document.getElementById('notepad-overlay').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function renderNotepadBody(note) {
+  const body = document.getElementById('notepad-body');
+  if (noteMode === 'free') {
+    body.innerHTML = `
+      <textarea class="notepad-textarea" id="note-textarea" placeholder="Type your notes here...\n\nExamples:\n• Guest names & contact numbers\n• Vendor contact details\n• Sizes, colours, quantities\n• Tasks to follow up on...">${note.free||''}</textarea>
+    `;
+  } else {
+    const items = note.list || [];
+    body.innerHTML = `
+      <div class="quick-list-section">
+        <div class="quick-list-title">List Entries</div>
+        <ul class="quick-list-items" id="note-list-items">
+          ${items.map((it, idx) => `
+            <li class="quick-list-item">
+              <span>${it}</span>
+              <button class="del-entry" onclick="deleteListEntry(${idx})">✕</button>
+            </li>
+          `).join('')}
+        </ul>
+        <div class="quick-add-row">
+          <input type="text" class="quick-add-input" id="note-list-input" placeholder="Add an entry (name, item, note)..." onkeydown="if(event.key==='Enter') addListEntry()">
+          <button class="btn btn-secondary" style="font-size:12px" onclick="addListEntry()">＋</button>
+        </div>
+      </div>
+      <textarea class="notepad-textarea" id="note-textarea" style="min-height:120px" placeholder="Additional free-form notes...">${note.free||''}</textarea>
+    `;
+    setTimeout(() => document.getElementById('note-list-input')?.focus(), 80);
+  }
+}
+
+function setNoteMode(mode) {
+  noteMode = mode;
+  const { catId, itemId } = notepadTarget;
+  const note = state.notes[catId + '__' + itemId] || { free:'', list:[] };
+  renderNotepadBody(note);
+}
+
+function addListEntry() {
+  const inp = document.getElementById('note-list-input');
+  const val = inp.value.trim();
+  if (!val) return;
+  const { catId, itemId } = notepadTarget;
+  const key = catId + '__' + itemId;
+  if (!state.notes[key]) state.notes[key] = { free:'', list:[] };
+  state.notes[key].list.push(val);
+  inp.value = '';
+  renderNotepadBody(state.notes[key]);
+  saveState();
+  setTimeout(() => document.getElementById('note-list-input')?.focus(), 50);
+}
+
+function deleteListEntry(idx) {
+  const { catId, itemId } = notepadTarget;
+  const key = catId + '__' + itemId;
+  state.notes[key].list.splice(idx, 1);
+  renderNotepadBody(state.notes[key]);
+  saveState();
+}
+
+function saveNote() {
+  const { catId, itemId } = notepadTarget;
+  const key = catId + '__' + itemId;
+  if (!state.notes[key]) state.notes[key] = { free:'', list:[] };
+  const ta = document.getElementById('note-textarea');
+  if (ta) state.notes[key].free = ta.value;
+  saveState();
+  closeNotepad();
+  render();
+}
+
+function closeNotepad() {
+  // save textarea before closing
+  if (notepadTarget) {
+    const { catId, itemId } = notepadTarget;
+    const key = catId + '__' + itemId;
+    const ta = document.getElementById('note-textarea');
+    if (ta) {
+      if (!state.notes[key]) state.notes[key] = { free:'', list:[] };
+      state.notes[key].free = ta.value;
+      saveState();
+    }
+  }
+  document.getElementById('notepad-overlay').style.display = 'none';
+  document.body.style.overflow = '';
+  notepadTarget = null;
+  render();
+}
+
+function closeNotepadOnOverlay(e) {
+  if (e.target === document.getElementById('notepad-overlay')) closeNotepad();
+}
+
+// ===================== ADD CATEGORY =====================
+const EMOJIS = ['🏛️','🕉️','👰','🤵','🎵','🍽️','📸','💌','🛍️','🚗','💰','🌸','📋','👨‍👩‍👧‍👦','💍','🎊','🧧','🪔','🌺','🎁','🏠','✈️','🎤','📱','⏰'];
+let selectedEmojiVal = '📋';
+
+function openAddCategory() {
+  const grid = document.getElementById('emoji-grid');
+  grid.innerHTML = EMOJIS.map(e => `<button class="emoji-opt ${e===selectedEmojiVal?'selected':''}" onclick="selectEmoji('${e}')">${e}</button>`).join('');
+  document.getElementById('new-cat-name').value = '';
+  document.getElementById('cat-overlay').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => document.getElementById('new-cat-name').focus(), 100);
+}
+
+function closeAddCategory() {
+  document.getElementById('cat-overlay').style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+function closeCatOnOverlay(e) {
+  if (e.target === document.getElementById('cat-overlay')) closeAddCategory();
+}
+
+function selectEmoji(e) {
+  selectedEmojiVal = e;
+  document.querySelectorAll('.emoji-opt').forEach(el => {
+    el.classList.toggle('selected', el.textContent === e);
+  });
+}
+
+function confirmAddCategory() {
+  const name = document.getElementById('new-cat-name').value.trim();
+  if (!name) { document.getElementById('new-cat-name').focus(); return; }
+  const id = 'cat_' + Date.now();
+  state.categories.push({ id, icon: selectedEmojiVal, title: name, items: [] });
+  saveState();
+  closeAddCategory();
+  render();
+  setTimeout(() => document.getElementById('cat-'+id)?.scrollIntoView({ behavior:'smooth' }), 100);
+}
+
+// ===================== EXPORT =====================
+function exportData() {
+  let txt = '🌺 SOUTH INDIAN WEDDING CHECKLIST\n';
+  txt += '================================\n\n';
+  state.categories.forEach(cat => {
+    const done = cat.items.filter(i => i.done).length;
+    txt += `${cat.icon} ${cat.title.toUpperCase()} (${done}/${cat.items.length})\n`;
+    txt += '-'.repeat(40) + '\n';
+    cat.items.forEach(item => {
+      txt += `  [${item.done?'✓':' '}] ${item.text}\n`;
+      const note = state.notes[cat.id + '__' + item.id];
+      if (note) {
+        if (note.list?.length) {
+          note.list.forEach(l => txt += `        • ${l}\n`);
+        }
+        if (note.free?.trim()) {
+          txt += `       Notes: ${note.free.trim().replace(/\n/g,'\n       ')}\n`;
+        }
+      }
+    });
+    txt += '\n';
+  });
+  const blob = new Blob([txt], {type:'text/plain'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'wedding-checklist.txt';
+  a.click();
+}
+
+// ===================== INIT =====================
+render();
+</script>
+</body>
+</html>
